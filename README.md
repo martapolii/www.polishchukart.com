@@ -22,5 +22,5 @@ This project demonstrates my ability to create a visually engaging and fully fun
 - once I set up my home server I want to use **garage to store the images** & then provide them to the site through URL's. Kinda like AWS S3 buckets but free! (I think). The current solution is not practical at all - the images are literally loaded into the front end code (i.e. hard-coded, awful ik, I was a rookie at the time)
   - the artist (hi dad) uploads the paintings + details to p-base - unfortunately they don't offer an API but I may be able to load the images through URLS (tbd if this degrades the quality), or scrape the site? but that may have legal implications, I need to look into it 
 
-## Ideas for the ~ future ~
+## Ideas for the ~  future  ~
 - considering making a v2 of this that uses a Blendr model to create a 3-D gallery that users can 'walk-through' and look at the paintings. Purely for the fun of it & the learning experience. I wanted to do it for my portfolio but what kind of hiring manager has the time to look through that
